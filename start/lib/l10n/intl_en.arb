@@ -1,0 +1,129 @@
+{
+    "name":"Moustafa Ahmed",
+    "@name": {
+    "description": "The user's full name displayed below the avatar"
+    },
+    "job_nickname":"Software Engineer",
+    "job_one":"Building secure apps",
+    "job_two":"with Flutter & Web",
+    "Explore_work":"Explore My Work",
+
+    "aboutTitle": "About Me",
+    "@aboutTitle": {
+    "description": "The title displayed at the top of the About screen"
+    },
+
+   "aboutDescription": "I am a software engineer with a passion for building secure and scalable applications. With experience in Flutter and web development, I am dedicated to creating innovative solutions that drive business success.",
+   "@aboutDescription": {
+    "description": "Paragraph describing the user's background and expertise"
+    },
+
+    "skillsTitle": "Skills",
+    "@skillsTitle": {
+    "description": "Title for the skills section in the About page"
+    },
+
+    "skillMobile": "Mobile",
+    "@skillMobile": {
+    "description": "Label for the Mobile development skill"
+    },
+
+    "skillWeb": "Web",
+    "@skillWeb": {
+    "description": "Label for the Web development skill"
+  },
+
+   "skillAppSecurity": "App Security",
+   "@skillAppSecurity": {
+    "description": "Label for the App Security skill"
+  },
+
+   "skillSoftSkills": "Soft Skills",
+   "@skillSoftSkills": {
+    "description": "Label for the Soft Skills section"
+  },
+
+
+
+  "CertificatesPageTitle":"Certificates",
+  "CertificatesGridApplication":"applications",
+  "CertificatesGridUIUX":"UI/UX",
+  "CertificatesGridSecurity":"Security",
+  "CertificatesGridSoft Skills":"Soft Skills",
+  
+  "drawerHome": "Home",
+  "@drawerHome": {
+    "description": "Home item in the navigation drawer"
+  },
+
+  "drawerTranslate": "Translate",
+  "@drawerTranslate": {
+    "description": "Toggle button to change app language"
+  },
+
+  "drawerHelp": "Help",
+  "@drawerHelp": {
+    "description": "Help item in the navigation drawer"
+  },
+
+  "navHome": "Home",
+  "@navHome": {
+    "description": "Bottom navigation tab for Home screen"
+  },
+
+  "navAbout": "About",
+  "@navAbout": {
+    "description": "Bottom navigation tab for About screen"
+  },
+
+  "navCertificates": "Certificates",
+  "@navCertificates": {
+    "description": "Bottom navigation tab for Certificates screen"
+  },
+
+  "navProjects": "Projects",
+  "@navProjects": {
+    "description": "Bottom navigation tab for Projects screen"
+  },
+
+  "navContact": "Contact",
+  "@navContact": {
+    "description": "Bottom navigation tab for Contact screen"
+  },
+  "certificatesTitle": "Certificates",
+  "@certificatesTitle": {
+    "description": "Title of the certificates screen"
+  },
+
+  "certificateApplication": "Application",
+  "@certificateApplication": {
+    "description": "Application certificate item"
+  },
+
+  "certificateUiUx": "UI / UX",
+  "@certificateUiUx": {
+    "description": "UI/UX certificate item"
+  },
+
+  "certificateSecurity": "Security",
+  "@certificateSecurity": {
+    "description": "Security certificate item"
+  },
+
+  "certificateSoftSkills": "Soft Skills",
+  "@certificateSoftSkills": {
+    "description": "Soft skills certificate item"
+  },
+  "contactTitle": "📞 Contact Me",
+
+  "contactMobile": "Mobile",
+  "contactEmail": "Email",
+  "contactLinkedIn": "LinkedIn",
+  "contactGithub": "GitHub",
+  "contactTelegram": "Telegram",
+  "contactFacebook": "Facebook",
+
+  "downloadCv": "Download CV (PDF)"
+
+
+}

@@ -1,0 +1,65 @@
+name: start
+description: A new Flutter project.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  font_awesome_flutter: ^10.7.0
+  url_launcher: ^6.3.0
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_native_splash: ^2.4.7
+  flutter_launcher_icons: ^0.13.1
+
+flutter_native_splash:
+  android: true
+  ios: false
+  web: false
+  color: "#FFFFFF"
+  image: assets/app_logo.png
+  branding: assets/branding_logo.png
+  color_dark: "#00001c"
+  image_dark: assets/app_logo_dart.png
+  branding_dark: assets/branding_logo_dart.png
+  android_12:
+    color: "#FFFFFF"
+    image: assets/app_logo.png
+    branding: assets/branding_logo.png
+    color_dark: "#00001c"
+    image_dark: assets/app_logo_dart.png
+    branding_dark: assets/branding_logo_dart.png
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/m2.jpg"
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/
+
+# ✅ لازم تكون خارج flutter
+gen-l10n:
+  arb-dir: lib/l10n
+  template-arb-file: intl_en.arb
+  output-localization-file: S.dart
+  output-class: S
+  nullable-getter: false
+

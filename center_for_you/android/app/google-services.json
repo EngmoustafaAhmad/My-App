@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "718426603076",
+    "project_id": "center-for-you",
+    "storage_bucket": "center-for-you.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:718426603076:android:19e5f001debed5c5a18611",
+        "android_client_info": {
+          "package_name": "com.example.center_for_you"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYIsxMCftvCdsSeXXLweEBFWVm696XhEs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

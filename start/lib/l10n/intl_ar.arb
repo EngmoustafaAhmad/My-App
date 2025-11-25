@@ -1,0 +1,50 @@
+{
+  "name": "مصطفى أحمد",
+  
+  "job_nickname": "مهندس برمجيات",
+  "job_one": "بناء تطبيقات آمنة",
+  "job_two": "باستخدام Flutter والويب",
+  "Explore_work": "استكشف أعمالي",
+
+  "aboutTitle": "نبذة عني",
+  "aboutDescription": "أنا مهندس برمجيات شغوف ببناء تطبيقات آمنة وقابلة للتطوير. لدي خبرة في تطوير التطبيقات باستخدام Flutter وتطوير الويب، وأسعى دائماً لتقديم حلول مبتكرة تدعم نجاح الأعمال.",
+
+  "skillsTitle": "المهارات",
+  "skillMobile": "تطبيقات الموبايل",
+  "skillWeb": "تطوير الويب",
+  "skillAppSecurity": "أمن التطبيقات",
+  "skillSoftSkills": "المهارات الشخصية",
+
+  "CertificatesPageTitle": "الشهادات",
+  "CertificatesGridApplication": "تطبيقات",
+  "CertificatesGridUIUX": "تصميم UI/UX",
+  "CertificatesGridSecurity": "الأمن السيبراني",
+  "CertificatesGridSoft Skills": "المهارات الشخصية",
+
+  "drawerHome": "الرئيسية",
+  "drawerTranslate": "تغيير اللغة",
+  "drawerHelp": "مساعدة",
+
+  "navHome": "الرئيسية",
+  "navAbout": "نبذة",
+  "navCertificates": "الشهادات",
+  "navProjects": "المشاريع",
+  "navContact": "تواصل",
+
+  "certificatesTitle": "الشهادات",
+  "certificateApplication": "تطبيقات",
+  "certificateUiUx": "تصميم UI/UX",
+  "certificateSecurity": "الأمن السيبراني",
+  "certificateSoftSkills": "مهارات شخصية",
+
+  "contactTitle": "📞 تواصل معي",
+
+  "contactMobile": "موبايل",
+  "contactEmail": "البريد الإلكتروني",
+  "contactLinkedIn": "لينكدإن",
+  "contactGithub": "جيت هاب",
+  "contactTelegram": "تيليجرام",
+  "contactFacebook": "فيسبوك",
+
+  "downloadCv": "تحميل السيرة الذاتية (PDF)"
+}
